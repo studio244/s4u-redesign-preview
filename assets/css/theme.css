@@ -347,7 +347,7 @@ h1 em, h2 em, .head__title em, .hero__title em {
 .svc:hover, .svc:focus-within { box-shadow: var(--shadow-2); border-color: transparent; translate: 0 -6px; }
 .svc::before { content: counter(svc, decimal-leading-zero) / ""; position: absolute; z-index: 1; top: var(--s-4); right: var(--s-4); font: 800 .86rem var(--font-head); color: var(--navy-950); background: var(--gold); padding: 7px 11px; border-radius: var(--r-sm) var(--r-sm) var(--r-sm) 0; }
 .svc__media { aspect-ratio: 16/11; overflow: hidden; background: var(--line); }
-.svc__media img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 12%; transition: filter var(--t-med); }
+.svc__media img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 12%; transition: filter var(--t-med); transform-origin: 50% 0; }
 .svc:hover .svc__media img { filter: saturate(1.15); }
 .svc__body { padding: var(--s-5); display: flex; flex-direction: column; flex: 1; position: relative; }
 .svc__body .badge { margin-top: -50px; margin-bottom: var(--s-4); position: relative; z-index: 1; box-shadow: 0 0 0 5px var(--white); }
@@ -926,14 +926,14 @@ html.motion { scroll-behavior: auto; }
 }
 
 /* ---------- Photographs made for the website: focal points per picture ---------- */
-.shot-hero { --fx: 82%; --fy: 14%; }
-.shot-accueil { --fx: 62%; --fy: 20%; }
-.shot-veille { --fx: 50%; --fy: 42%; }
-.shot-patrouille { --fx: 40%; --fy: 16%; }
-.shot-evenement { --fx: 32%; --fy: 12%; }
-.shot-residence { --fx: 70%; --fy: 18%; }
-.shot-protection { --fx: 38%; --fy: 12%; }
-.shot-formation { --fx: 50%; --fy: 28%; }
+.shot-hero { --fx: 50%; --fy: 62%; }
+.shot-accueil { --fx: 50%; --fy: 45%; }
+.shot-veille { --fx: 62%; --fy: 40%; }
+.shot-patrouille { --fx: 55%; --fy: 62%; }
+.shot-evenement { --fx: 40%; --fy: 30%; }
+.shot-residence { --fx: 28%; --fy: 22%; }
+.shot-protection { --fx: 50%; --fy: 0%; }
+.shot-formation { --fx: 50%; --fy: 40%; }
 img.shot.shot { object-position: var(--fx, 50%) var(--fy, 25%); }
 
 /* page banners: on wide screens the photograph sits beside the title */
